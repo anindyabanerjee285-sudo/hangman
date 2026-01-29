@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #1e1e2f, #3a3a6a);
+  font-family: Arial, sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.game-container {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  width: 350px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+#hangman {
+  font-size: 60px;
+  margin: 15px 0;
+}
+
+.word {
+  font-size: 28px;
+  letter-spacing: 8px;
+  margin: 20px 0;
+}
+
+.letters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.letters button {
+  margin: 4px;
+  padding: 10px;
+  width: 40px;
+  background: #ff4d6d;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.letters button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #4caf50;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#message {
+  font-size: 18px;
+  margin-top: 10px;
+}
